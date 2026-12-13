@@ -1,0 +1,7 @@
+out1/
+out2/
+output/
+chrome-profile/
+dev/serve.log
+dev/serve.pid
+dev/*-300.jpg

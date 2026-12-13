@@ -1,8 +1,8 @@
 # LANTERN DEEP
 
 [![Bounty](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
-[![Rank](https://make.fun/badge/best-maze-game-20261212-1200/atomicbyte2-ai/lantern-deep-maze-20261212-r2-r2/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
-[![Reward](https://make.fun/badge/best-maze-game-20261212-1200/atomicbyte2-ai/lantern-deep-maze-20261212-r2-r2/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
+[![Rank](https://make.fun/badge/best-maze-game-20261212-1200/atomicbyte2-ai/lantern-deep-maze-20261212-r2/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
+[![Reward](https://make.fun/badge/best-maze-game-20261212-1200/atomicbyte2-ai/lantern-deep-maze-20261212-r2/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
 
 You are a lantern-keeper diving into a flooded, neon-lit catacomb, vault by
 vault. Your lantern oil burns as you walk and the light radius shrinks with
